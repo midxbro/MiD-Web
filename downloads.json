@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0-beta",
+  "os": "windows",
+  "arch": "x64",
+  "downloads": {
+    "setup": {
+      "name": "MiDClient-Setup.exe",
+      "url": "https://www.dropbox.com/scl/fi/0m6ty84kwjodk1fho0adn/MiDClient-Setup.exe?rlkey=zy6nicnmvd4tiybnk1rhdkltt&st=iz26cy4j&dl=1",
+      "bytes": 110535853,
+      "sha256": "d6f458b888bb55abbc9209b944da71951d4f57538663c4a42653c1b055d5de60"
+    },
+    "portable": {
+      "name": "MiDClient-Windows-x64.zip",
+      "url": "https://www.dropbox.com/scl/fi/uiu1fjw9t4url92xpjnte/MiDClient-Windows-x64.zip?rlkey=x4y6l5eznf1getwg4f2z2ny4i&st=glm6jgvl&dl=1",
+      "bytes": 119635471,
+      "sha256": "a9e9df63a744442eb3dec8a6bc0d66f6ee39c2bfdf99eb8cfa628836784e7f2a"
+    }
+  }
+}

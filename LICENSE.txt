@@ -1,0 +1,17 @@
+MiD Client Software Licence
+Beta 0.1.0 · Windows installer and portable ZIP
+
+What you can do
+You may install and use MiD Client for personal play and keep a backup. You may share the official download page, post screenshots, record gameplay and install compatible mods.
+
+Source code and cracks
+Without written permission from the rights holder, you may not reverse engineer, decompile or disassemble proprietary MiD software, reconstruct its source code, or publish or share that code. You may not bypass its protections or create, use or distribute cracks, key generators or unauthorized patched builds.
+
+Copies and redistribution
+You may not sell, repackage, mirror or redistribute proprietary MiD files or modified versions without written permission. Do not present unofficial builds as genuine MiD releases.
+
+Scope and exceptions
+These terms cover the proprietary parts of the MiD launcher and HUD. Minecraft, third-party libraries, fonts, mods and other separately licensed components remain subject to their own licences. These restrictions do not apply where applicable law protects your right to perform an activity.
+
+Ownership
+The rights holders retain ownership of their software and assets. All rights in proprietary MiD components are reserved except those expressly granted here.
